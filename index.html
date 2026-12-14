@@ -81,28 +81,31 @@ p{line-height:1.7}
 @media(max-width:760px){.hero-grid,.solution-layout{grid-template-columns:1fr}.hero-grid{gap:25px}.problem-card{padding:19px}.takeaway-grid{grid-template-columns:1fr}.panel,.demo-card{padding:19px}.top{padding-top:16px}.footer{gap:14px;flex-wrap:wrap}.mock-stats{gap:6px}.mock-stat{padding:10px}.mock-stat strong{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
-/* Redesigned title slide: stronger project and presenter identity. */
-.title-slide{width:min(1050px,100%)}
-.title-content{text-align:center;max-width:900px;margin:0 auto}
-.title-content>.kicker{margin-bottom:12px}
-.title-mark{width:58px;height:58px;margin:0 auto 12px;border-radius:18px;background:linear-gradient(145deg,#6687f1,#3c60d4);color:#fff;display:grid;place-items:center;font:800 31px Manrope,sans-serif;box-shadow:0 9px 22px #4269df38}
-.project-title{font-size:clamp(64px,10vw,104px);line-height:.98;letter-spacing:-6px;margin:0;color:#1d2b46;max-width:none}
-.project-title span{color:#5275e8}
-.title-subtitle{font-size:clamp(15px,2vw,19px);color:#7b879a;margin:15px auto 17px;max-width:620px}
-.presenter-name{font:800 clamp(23px,3.2vw,31px) Manrope,sans-serif;color:#344766;letter-spacing:-.8px}
-.title-divider{height:1px;width:72px;background:#dce3f4;margin:23px auto}
-.title-problem{text-align:left;padding:18px 23px}
-.problem-lines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
-.problem-lines .line{padding:12px 15px;border-bottom:0;border-right:1px solid #edf0f5}
-.problem-lines .line:first-child{padding-left:0}
-.problem-lines .line:last-child{border-right:0;padding-right:0}
-.title-actions{justify-content:center;margin-top:18px}
+/* Slightly larger supporting typography for comfortable presentation viewing. */
+.startsmart-title{font:800 clamp(58px,8vw,88px)/1.02 Manrope,sans-serif;letter-spacing:-4px;color:#1d2b46;margin:0 0 18px;max-width:700px}
+.startsmart-title span{color:#5275e8}
+.name{font-size:clamp(19px,2.3vw,23px);font-weight:800;color:#344766;letter-spacing:-.4px}
+.kicker{font-size:12px;letter-spacing:2px}
+.intro{font-size:19px;line-height:1.75}
+.problem-card{padding:29px}
+.card-label{font-size:12px;letter-spacing:1.6px}
+.problem-card .line{font-size:16px;line-height:1.7;padding:16px 0}
+.problem-card strong{font-size:16px;margin-bottom:5px}
+.btn{font-size:14px;padding:14px 20px}
+.counter{font-size:14px}
+.footer{font-size:12px}
+.controls button{font-size:16px}
+.takeaway p{font-size:14px;line-height:1.7}
+.takeaway h3{font-size:19px}
+.muted{font-size:16px;line-height:1.75}
+.takeaway .num{font-size:30px}
+.closing{font-size:15px;line-height:1.6}
 @media(max-width:760px){
- .project-title{letter-spacing:-3px}
- .title-problem{padding:17px}
- .problem-lines{grid-template-columns:1fr}
- .problem-lines .line,.problem-lines .line:first-child,.problem-lines .line:last-child{padding:10px 0;border-right:0;border-bottom:1px solid #edf0f5}
- .problem-lines .line:last-child{border-bottom:0}
+ .startsmart-title{font-size:clamp(50px,13vw,70px);letter-spacing:-3px}
+ .problem-card{padding:21px}
+ .problem-card .line{font-size:15px}
+ .card-label{font-size:11px}
+ .intro{font-size:17px}
 }
 
 </style>
@@ -115,23 +118,21 @@ p{line-height:1.7}
  </header>
  <div class="progress"><span id="progressBar"></span></div>
  <main>
-  <section class="slide active title-slide" data-slide="0" aria-label="StartSmart introduction">
-   <div class="title-content">
-    <div class="kicker">BMIS 235 · FINAL PROJECT</div>
-    <div class="title-mark">S</div>
-    <h1 class="project-title">Start<span>Smart</span></h1>
-    <p class="title-subtitle">A better way to get started, stay organized, and keep moving forward.</p>
-    <div class="presenter-name">Heath Pengilly Jr.</div>
-    <div class="title-divider"></div>
-    <div class="problem-card title-problem">
-     <div class="card-label">THE PROBLEM I WANTED TO SOLVE</div>
-     <div class="problem-lines">
-      <div class="line"><strong>The Problem</strong>Procrastinating my assignments and turning them in late.</div>
-      <div class="line"><strong>How I found it</strong>The missing or late assignments reflection on my grade.</div>
-      <div class="line"><strong>What fixed looks like</strong>No missing assignment notifications from Canvas.</div>
-     </div>
+  <section class="slide active" data-slide="0" aria-label="StartSmart introduction">
+   <div class="hero-grid">
+    <div>
+     <div class="kicker">BMIS 235 · FINAL PROJECT</div>
+     <h1 class="startsmart-title">Start<span>Smart</span></h1>
+     <p class="intro">A personal academic workspace designed to help me stop putting assignments off and start making progress earlier.</p>
+     <div class="name">Heath Pengilly Jr.</div>
+     <div class="actions"><a class="btn primary" href="https://startsmart.pengillyheath.workers.dev" target="_blank" rel="noopener">Open StartSmart for the demo ↗</a><button class="btn secondary" data-go="1">Skip to takeaways</button></div>
     </div>
-    <div class="actions title-actions"><a class="btn primary" href="https://startsmart.pengillyheath.workers.dev" target="_blank" rel="noopener">Open StartSmart for the demo ↗</a><button class="btn secondary" data-go="1">Skip to takeaways</button></div>
+    <aside class="problem-card">
+     <div class="card-label">THE PROBLEM I WANTED TO SOLVE</div>
+     <div class="line"><strong>The Problem</strong>Procrastinating my assignments and turning them in late.</div>
+     <div class="line"><strong>How I found it</strong>The missing or late assignments reflection on my grade.</div>
+     <div class="line"><strong>What fixed looks like</strong>No missing assignment notifications from Canvas.</div>
+    </aside>
    </div>
   </section>
 
